@@ -32,11 +32,11 @@
             this.label2 = new System.Windows.Forms.Label();
             this.btnSignup = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
-            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.txtEmail = new System.Windows.Forms.TextBox();
             this.label5 = new System.Windows.Forms.Label();
-            this.textBox3 = new System.Windows.Forms.TextBox();
+            this.txtNewUsername = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtNewPassword = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.SuspendLayout();
@@ -89,13 +89,13 @@
             this.label3.TabIndex = 42;
             this.label3.Text = "Username:";
             // 
-            // textBox2
+            // txtEmail
             // 
-            this.textBox2.Location = new System.Drawing.Point(234, 266);
-            this.textBox2.Multiline = true;
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(327, 44);
-            this.textBox2.TabIndex = 37;
+            this.txtEmail.Location = new System.Drawing.Point(234, 266);
+            this.txtEmail.Multiline = true;
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Size = new System.Drawing.Size(327, 44);
+            this.txtEmail.TabIndex = 37;
             // 
             // label5
             // 
@@ -107,13 +107,13 @@
             this.label5.TabIndex = 38;
             this.label5.Text = "Email:";
             // 
-            // textBox3
+            // txtNewUsername
             // 
-            this.textBox3.Location = new System.Drawing.Point(234, 339);
-            this.textBox3.Multiline = true;
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(327, 44);
-            this.textBox3.TabIndex = 39;
+            this.txtNewUsername.Location = new System.Drawing.Point(234, 339);
+            this.txtNewUsername.Multiline = true;
+            this.txtNewUsername.Name = "txtNewUsername";
+            this.txtNewUsername.Size = new System.Drawing.Size(327, 44);
+            this.txtNewUsername.TabIndex = 39;
             // 
             // label6
             // 
@@ -125,13 +125,13 @@
             this.label6.TabIndex = 40;
             this.label6.Text = "Password:";
             // 
-            // textBox1
+            // txtNewPassword
             // 
-            this.textBox1.Location = new System.Drawing.Point(234, 417);
-            this.textBox1.Multiline = true;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(327, 44);
-            this.textBox1.TabIndex = 41;
+            this.txtNewPassword.Location = new System.Drawing.Point(234, 417);
+            this.txtNewPassword.Multiline = true;
+            this.txtNewPassword.Name = "txtNewPassword";
+            this.txtNewPassword.Size = new System.Drawing.Size(327, 44);
+            this.txtNewPassword.TabIndex = 41;
             // 
             // label4
             // 
@@ -163,11 +163,11 @@
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtNewPassword);
             this.Controls.Add(this.label6);
-            this.Controls.Add(this.textBox3);
+            this.Controls.Add(this.txtNewUsername);
             this.Controls.Add(this.label5);
-            this.Controls.Add(this.textBox2);
+            this.Controls.Add(this.txtEmail);
             this.Controls.Add(this.btnSignup);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
@@ -184,11 +184,11 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Button btnSignup;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.TextBox txtEmail;
         private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox textBox3;
+        private System.Windows.Forms.TextBox txtNewUsername;
         private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtNewPassword;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label7;
     }

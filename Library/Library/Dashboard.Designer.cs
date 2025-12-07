@@ -205,7 +205,7 @@
             this.btnDashboard.Location = new System.Drawing.Point(3, 39);
             this.btnDashboard.Name = "btnDashboard";
             this.btnDashboard.Padding = new System.Windows.Forms.Padding(0, 0, 15, 0);
-            this.btnDashboard.Size = new System.Drawing.Size(178, 57);
+            this.btnDashboard.Size = new System.Drawing.Size(233, 57);
             this.btnDashboard.TabIndex = 3;
             this.btnDashboard.Text = "    Dashboard";
             this.btnDashboard.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -233,7 +233,7 @@
             // 
             this.txtSearch.BackColor = System.Drawing.Color.Gainsboro;
             this.txtSearch.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtSearch.Location = new System.Drawing.Point(1532, 3);
+            this.txtSearch.Location = new System.Drawing.Point(1556, 2);
             this.txtSearch.Multiline = true;
             this.txtSearch.Name = "txtSearch";
             this.txtSearch.Size = new System.Drawing.Size(316, 34);
@@ -246,9 +246,9 @@
             this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSearch.ForeColor = System.Drawing.Color.Transparent;
             this.btnSearch.Image = ((System.Drawing.Image)(resources.GetObject("btnSearch.Image")));
-            this.btnSearch.Location = new System.Drawing.Point(1491, 1);
+            this.btnSearch.Location = new System.Drawing.Point(1509, 0);
             this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(35, 39);
+            this.btnSearch.Size = new System.Drawing.Size(41, 39);
             this.btnSearch.TabIndex = 3;
             this.btnSearch.UseVisualStyleBackColor = false;
             // 
@@ -257,7 +257,7 @@
             this.btnNotif.FlatAppearance.BorderColor = System.Drawing.Color.White;
             this.btnNotif.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnNotif.Image = ((System.Drawing.Image)(resources.GetObject("btnNotif.Image")));
-            this.btnNotif.Location = new System.Drawing.Point(1872, 3);
+            this.btnNotif.Location = new System.Drawing.Point(1878, 3);
             this.btnNotif.Name = "btnNotif";
             this.btnNotif.Size = new System.Drawing.Size(43, 33);
             this.btnNotif.TabIndex = 4;
