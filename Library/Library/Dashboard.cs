@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Library.model;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,9 +13,11 @@ namespace Library
 {
     public partial class Dashboard : Form
     {
-        public Dashboard()
+        private Users LoggedInUser;
+        public Dashboard(Users user)
         {
             InitializeComponent();
+            LoggedInUser = user;
         }
         private bool sidebarExpanded_click = false;
         private readonly int maxSidebarWidth = 250;
@@ -64,6 +67,29 @@ namespace Library
         private void btnMembersMng_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void btnProfile_Click(object sender, EventArgs e)
+        {
+            Profile profLib = new Profile(LoggedInUser);
+            profLib.Show();
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            DialogResult result = MessageBox.Show(
+                "Are you sure you want to logout?",
+                "Logout",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+                );
+
+            if (result == DialogResult.Yes)
+            {
+
+                this.Close();
+                new Admin_login().Show();
+            }
         }
     }
 }

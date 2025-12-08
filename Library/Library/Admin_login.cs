@@ -9,13 +9,12 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using MySql.Data.MySqlClient;
 using BCrypt.Net;
+using Library.model;
 
 namespace Library
 {
     public partial class Admin_login : Form
     {
-        private readonly string connectionString =
-            "Server=localhost; Port=3306; Database=library; Uid=root; Pwd=;";
         public Admin_login()
         {
             InitializeComponent();
@@ -25,69 +24,24 @@ namespace Library
         private void btnSignup_Click(object sender, EventArgs e)
         {
             string username = txtUsername.Text.Trim();
-            string enteredPassword = txtPassword.Text;
+            string password = txtPassword.Text.Trim();
 
-            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(enteredPassword))
+            Users user = UserRepository.Login(username, password);
+
+            if (user != null)
             {
-                MessageBox.Show("Please enter both username and password.",
-                                "Login Error",
-                                MessageBoxButtons.OK,
-                                MessageBoxIcon.Warning);
-                return;
+                MessageBox.Show("Login Successful", "Success");
+
+                this.Hide();
+                Dashboard dashb = new Dashboard(user);
+                dashb.Show();
+            }
+            else
+            {
+                MessageBox.Show("Invalid username or password.");
+
             }
 
-            using (MySqlConnection conn = new MySqlConnection(connectionString))
-            {
-                string query = "SELECT PasswordHash FROM users WHERE username = @Username LIMIT 1";
-
-                using (MySqlCommand cmd = new MySqlCommand(query, conn))
-                {
-                    cmd.Parameters.AddWithValue("@Username", username);
-
-                    try
-                    {
-                        conn.Open();
-                        object result = cmd.ExecuteScalar();
-
-                        if (result != null)
-                        {
-                            string storedHash = result.ToString();
-
-                            if (BCrypt.Net.BCrypt.Verify(enteredPassword, storedHash))
-                            {
-                                MessageBox.Show("Login Successfull!",
-                                                "Success",
-                                                MessageBoxButtons.OK,
-                                                MessageBoxIcon.Information);
-                                this.Hide();
-                                new Dashboard().Show();
-                            }
-                            else
-                            {
-                                MessageBox.Show("Invalid username or password.",
-                                                "Login Failed",
-                                                MessageBoxButtons.OK,
-                                                MessageBoxIcon.Error);
-                            }
-                        }
-                        else
-                        {
-                            MessageBox.Show("Invalid username or password.",
-                                                "Login Failed",
-                                                MessageBoxButtons.OK,
-                                                MessageBoxIcon.Error);
-                        }
-                    }
-                    catch(MySqlException ex)
-                    {
-                        MessageBox.Show($"Database Error: {ex.Message}",
-                                        "Connection Error",
-                                        MessageBoxButtons.OK,
-                                        MessageBoxIcon.Error);
-                    }
-                }
-            }
-
-        }
+        }   
     }
 }

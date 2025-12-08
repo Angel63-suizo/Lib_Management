@@ -91,10 +91,12 @@
             // 
             // txtEmail
             // 
+            this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtEmail.ForeColor = System.Drawing.Color.Gray;
             this.txtEmail.Location = new System.Drawing.Point(234, 266);
             this.txtEmail.Multiline = true;
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(327, 44);
+            this.txtEmail.Size = new System.Drawing.Size(327, 31);
             this.txtEmail.TabIndex = 37;
             // 
             // label5
@@ -109,10 +111,12 @@
             // 
             // txtNewUsername
             // 
+            this.txtNewUsername.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtNewUsername.ForeColor = System.Drawing.Color.Gray;
             this.txtNewUsername.Location = new System.Drawing.Point(234, 339);
             this.txtNewUsername.Multiline = true;
             this.txtNewUsername.Name = "txtNewUsername";
-            this.txtNewUsername.Size = new System.Drawing.Size(327, 44);
+            this.txtNewUsername.Size = new System.Drawing.Size(327, 32);
             this.txtNewUsername.TabIndex = 39;
             // 
             // label6
@@ -127,10 +131,12 @@
             // 
             // txtNewPassword
             // 
+            this.txtNewPassword.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtNewPassword.ForeColor = System.Drawing.Color.Gray;
             this.txtNewPassword.Location = new System.Drawing.Point(234, 417);
             this.txtNewPassword.Multiline = true;
             this.txtNewPassword.Name = "txtNewPassword";
-            this.txtNewPassword.Size = new System.Drawing.Size(327, 44);
+            this.txtNewPassword.Size = new System.Drawing.Size(327, 32);
             this.txtNewPassword.TabIndex = 41;
             // 
             // label4
