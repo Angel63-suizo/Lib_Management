@@ -28,55 +28,238 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Dashboard));
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea3 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend3 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series3 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea4 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend4 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series4 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.pictureBox4 = new System.Windows.Forms.PictureBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.label4 = new System.Windows.Forms.Label();
+            this.btnLogout = new System.Windows.Forms.Button();
+            this.btnProfile = new System.Windows.Forms.Button();
             this.pnlSidebar1 = new System.Windows.Forms.Panel();
             this.btnDashboard = new System.Windows.Forms.Button();
             this.btnSettings = new System.Windows.Forms.Button();
-            this.btntoggle = new System.Windows.Forms.Button();
             this.btnReports = new System.Windows.Forms.Button();
-            this.btnPayments = new System.Windows.Forms.Button();
-            this.btnInventory = new System.Windows.Forms.Button();
+            this.btnFinePenalty = new System.Windows.Forms.Button();
+            this.btnCatalog = new System.Windows.Forms.Button();
             this.btnCirculation = new System.Windows.Forms.Button();
-            this.btnLibRsc = new System.Windows.Forms.Button();
+            this.btnInventMan = new System.Windows.Forms.Button();
             this.btnMembersMng = new System.Windows.Forms.Button();
-            this.TimerSidebar = new System.Windows.Forms.Timer(this.components);
-            this.txtSearch = new System.Windows.Forms.TextBox();
-            this.btnSearch = new System.Windows.Forms.Button();
-            this.btnNotif = new System.Windows.Forms.Button();
-            this.btnProfile = new System.Windows.Forms.Button();
-            this.btnLogout = new System.Windows.Forms.Button();
-            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.pnlSidebar1.SuspendLayout();
+            this.panel5 = new System.Windows.Forms.Panel();
+            this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.chartPeakBorrowing = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            this.chart1 = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            this.panel4.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.panel3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
+            this.panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
+            this.pnlSidebar1.SuspendLayout();
+            this.panel5.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chartPeakBorrowing)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chart1)).BeginInit();
             this.SuspendLayout();
+            // 
+            // panel4
+            // 
+            this.panel4.Controls.Add(this.chart1);
+            this.panel4.Controls.Add(this.chartPeakBorrowing);
+            this.panel4.Controls.Add(this.panel5);
+            this.panel4.Controls.Add(this.panel1);
+            this.panel4.Controls.Add(this.panel3);
+            this.panel4.Controls.Add(this.panel2);
+            this.panel4.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel4.Location = new System.Drawing.Point(270, 0);
+            this.panel4.Name = "panel4";
+            this.panel4.Padding = new System.Windows.Forms.Padding(0, 40, 0, 0);
+            this.panel4.Size = new System.Drawing.Size(1654, 1055);
+            this.panel4.TabIndex = 18;
+            // 
+            // panel1
+            // 
+            this.panel1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
+            this.panel1.BackColor = System.Drawing.Color.AliceBlue;
+            this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel1.Controls.Add(this.label1);
+            this.panel1.Controls.Add(this.pictureBox1);
+            this.panel1.Location = new System.Drawing.Point(30, 62);
+            this.panel1.MinimumSize = new System.Drawing.Size(376, 416);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(376, 423);
+            this.panel1.TabIndex = 11;
+            // 
+            // label1
+            // 
+            this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.AliceBlue;
+            this.label1.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label1.Location = new System.Drawing.Point(121, 347);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(146, 23);
+            this.label1.TabIndex = 2;
+            this.label1.Text = "Overdue Books";
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(70, 29);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(239, 176);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.pictureBox1.TabIndex = 1;
+            this.pictureBox1.TabStop = false;
+            // 
+            // panel3
+            // 
+            this.panel3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
+            this.panel3.BackColor = System.Drawing.Color.AliceBlue;
+            this.panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel3.Controls.Add(this.pictureBox4);
+            this.panel3.Controls.Add(this.label2);
+            this.panel3.Location = new System.Drawing.Point(850, 62);
+            this.panel3.MinimumSize = new System.Drawing.Size(376, 416);
+            this.panel3.Name = "panel3";
+            this.panel3.Padding = new System.Windows.Forms.Padding(20);
+            this.panel3.Size = new System.Drawing.Size(376, 423);
+            this.panel3.TabIndex = 14;
+            // 
+            // pictureBox4
+            // 
+            this.pictureBox4.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox4.Image")));
+            this.pictureBox4.Location = new System.Drawing.Point(98, 52);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(199, 176);
+            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.pictureBox4.TabIndex = 3;
+            this.pictureBox4.TabStop = false;
+            // 
+            // label2
+            // 
+            this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label2.Location = new System.Drawing.Point(98, 347);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(199, 23);
+            this.label2.TabIndex = 2;
+            this.label2.Text = "Total Active Members";
+            // 
+            // panel2
+            // 
+            this.panel2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
+            this.panel2.BackColor = System.Drawing.Color.AliceBlue;
+            this.panel2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel2.Controls.Add(this.pictureBox2);
+            this.panel2.Controls.Add(this.label4);
+            this.panel2.Location = new System.Drawing.Point(441, 62);
+            this.panel2.MinimumSize = new System.Drawing.Size(376, 416);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(376, 423);
+            this.panel2.TabIndex = 12;
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
+            this.pictureBox2.Location = new System.Drawing.Point(76, 32);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(239, 176);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.pictureBox2.TabIndex = 3;
+            this.pictureBox2.TabStop = false;
+            // 
+            // label4
+            // 
+            this.label4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label4.Location = new System.Drawing.Point(123, 347);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(150, 23);
+            this.label4.TabIndex = 2;
+            this.label4.Text = "Currently Books";
+            // 
+            // btnLogout
+            // 
+            this.btnLogout.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.btnLogout.FlatAppearance.BorderColor = System.Drawing.Color.AliceBlue;
+            this.btnLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnLogout.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLogout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.btnLogout.Location = new System.Drawing.Point(0, 1009);
+            this.btnLogout.Name = "btnLogout";
+            this.btnLogout.Size = new System.Drawing.Size(268, 44);
+            this.btnLogout.TabIndex = 15;
+            this.btnLogout.Text = "Logout";
+            this.btnLogout.UseVisualStyleBackColor = true;
+            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
+            // 
+            // btnProfile
+            // 
+            this.btnProfile.Anchor = System.Windows.Forms.AnchorStyles.Right;
+            this.btnProfile.FlatAppearance.BorderColor = System.Drawing.Color.AliceBlue;
+            this.btnProfile.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnProfile.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnProfile.Image = ((System.Drawing.Image)(resources.GetObject("btnProfile.Image")));
+            this.btnProfile.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnProfile.Location = new System.Drawing.Point(0, -1);
+            this.btnProfile.Name = "btnProfile";
+            this.btnProfile.Size = new System.Drawing.Size(268, 62);
+            this.btnProfile.TabIndex = 5;
+            this.btnProfile.Text = "   Profile";
+            this.btnProfile.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnProfile.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnProfile.UseVisualStyleBackColor = true;
+            this.btnProfile.Click += new System.EventHandler(this.btnProfile_Click);
             // 
             // pnlSidebar1
             // 
             this.pnlSidebar1.AccessibleRole = System.Windows.Forms.AccessibleRole.MenuBar;
-            this.pnlSidebar1.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.pnlSidebar1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.pnlSidebar1.BackColor = System.Drawing.Color.AliceBlue;
             this.pnlSidebar1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlSidebar1.Controls.Add(this.btnLogout);
             this.pnlSidebar1.Controls.Add(this.btnDashboard);
             this.pnlSidebar1.Controls.Add(this.btnSettings);
-            this.pnlSidebar1.Controls.Add(this.btntoggle);
+            this.pnlSidebar1.Controls.Add(this.btnProfile);
             this.pnlSidebar1.Controls.Add(this.btnReports);
-            this.pnlSidebar1.Controls.Add(this.btnPayments);
-            this.pnlSidebar1.Controls.Add(this.btnInventory);
+            this.pnlSidebar1.Controls.Add(this.btnFinePenalty);
+            this.pnlSidebar1.Controls.Add(this.btnCatalog);
             this.pnlSidebar1.Controls.Add(this.btnCirculation);
-            this.pnlSidebar1.Controls.Add(this.btnLibRsc);
+            this.pnlSidebar1.Controls.Add(this.btnInventMan);
             this.pnlSidebar1.Controls.Add(this.btnMembersMng);
-            this.pnlSidebar1.Location = new System.Drawing.Point(3, -4);
-            this.pnlSidebar1.MaximumSize = new System.Drawing.Size(270, 1000);
-            this.pnlSidebar1.MinimumSize = new System.Drawing.Size(35, 800);
+            this.pnlSidebar1.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pnlSidebar1.Location = new System.Drawing.Point(0, 0);
+            this.pnlSidebar1.MaximumSize = new System.Drawing.Size(270, 1055);
+            this.pnlSidebar1.MinimumSize = new System.Drawing.Size(35, 1055);
             this.pnlSidebar1.Name = "pnlSidebar1";
             this.pnlSidebar1.RightToLeft = System.Windows.Forms.RightToLeft.No;
-            this.pnlSidebar1.Size = new System.Drawing.Size(270, 964);
-            this.pnlSidebar1.TabIndex = 0;
+            this.pnlSidebar1.Size = new System.Drawing.Size(270, 1055);
+            this.pnlSidebar1.TabIndex = 19;
             // 
             // btnDashboard
             // 
@@ -113,20 +296,6 @@
             this.btnSettings.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnSettings.UseVisualStyleBackColor = false;
             // 
-            // btntoggle
-            // 
-            this.btntoggle.BackColor = System.Drawing.Color.AliceBlue;
-            this.btntoggle.FlatAppearance.BorderColor = System.Drawing.Color.AliceBlue;
-            this.btntoggle.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btntoggle.Image = ((System.Drawing.Image)(resources.GetObject("btntoggle.Image")));
-            this.btntoggle.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btntoggle.Location = new System.Drawing.Point(3, 3);
-            this.btntoggle.Name = "btntoggle";
-            this.btntoggle.Size = new System.Drawing.Size(262, 37);
-            this.btntoggle.TabIndex = 1;
-            this.btntoggle.UseVisualStyleBackColor = false;
-            this.btntoggle.Click += new System.EventHandler(this.btntoggle_Click);
-            // 
             // btnReports
             // 
             this.btnReports.BackColor = System.Drawing.Color.Transparent;
@@ -143,42 +312,40 @@
             this.btnReports.Text = "   Reports";
             this.btnReports.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnReports.UseVisualStyleBackColor = false;
-            this.btnReports.Click += new System.EventHandler(this.btnReports_Click);
             // 
-            // btnPayments
+            // btnFinePenalty
             // 
-            this.btnPayments.BackColor = System.Drawing.Color.Transparent;
-            this.btnPayments.FlatAppearance.BorderColor = System.Drawing.Color.AliceBlue;
-            this.btnPayments.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnPayments.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnPayments.ForeColor = System.Drawing.Color.Black;
-            this.btnPayments.Image = ((System.Drawing.Image)(resources.GetObject("btnPayments.Image")));
-            this.btnPayments.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnPayments.Location = new System.Drawing.Point(-1, 501);
-            this.btnPayments.Name = "btnPayments";
-            this.btnPayments.Size = new System.Drawing.Size(266, 57);
-            this.btnPayments.TabIndex = 2;
-            this.btnPayments.Text = "   Payments";
-            this.btnPayments.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnPayments.UseVisualStyleBackColor = false;
-            this.btnPayments.Click += new System.EventHandler(this.btnPayments_Click);
+            this.btnFinePenalty.BackColor = System.Drawing.Color.Transparent;
+            this.btnFinePenalty.FlatAppearance.BorderColor = System.Drawing.Color.AliceBlue;
+            this.btnFinePenalty.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnFinePenalty.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnFinePenalty.ForeColor = System.Drawing.Color.Black;
+            this.btnFinePenalty.Image = ((System.Drawing.Image)(resources.GetObject("btnFinePenalty.Image")));
+            this.btnFinePenalty.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnFinePenalty.Location = new System.Drawing.Point(-1, 501);
+            this.btnFinePenalty.Name = "btnFinePenalty";
+            this.btnFinePenalty.Size = new System.Drawing.Size(266, 57);
+            this.btnFinePenalty.TabIndex = 2;
+            this.btnFinePenalty.Text = "   Fine and Penalty";
+            this.btnFinePenalty.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnFinePenalty.UseVisualStyleBackColor = false;
             // 
-            // btnInventory
+            // btnCatalog
             // 
-            this.btnInventory.BackColor = System.Drawing.Color.Transparent;
-            this.btnInventory.FlatAppearance.BorderColor = System.Drawing.Color.AliceBlue;
-            this.btnInventory.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnInventory.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnInventory.ForeColor = System.Drawing.Color.Black;
-            this.btnInventory.Image = ((System.Drawing.Image)(resources.GetObject("btnInventory.Image")));
-            this.btnInventory.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnInventory.Location = new System.Drawing.Point(2, 411);
-            this.btnInventory.Name = "btnInventory";
-            this.btnInventory.Size = new System.Drawing.Size(263, 57);
-            this.btnInventory.TabIndex = 2;
-            this.btnInventory.Text = "   Inventory";
-            this.btnInventory.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnInventory.UseVisualStyleBackColor = false;
+            this.btnCatalog.BackColor = System.Drawing.Color.Transparent;
+            this.btnCatalog.FlatAppearance.BorderColor = System.Drawing.Color.AliceBlue;
+            this.btnCatalog.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCatalog.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCatalog.ForeColor = System.Drawing.Color.Black;
+            this.btnCatalog.Image = ((System.Drawing.Image)(resources.GetObject("btnCatalog.Image")));
+            this.btnCatalog.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnCatalog.Location = new System.Drawing.Point(2, 411);
+            this.btnCatalog.Name = "btnCatalog";
+            this.btnCatalog.Size = new System.Drawing.Size(263, 57);
+            this.btnCatalog.TabIndex = 2;
+            this.btnCatalog.Text = "   Catalog";
+            this.btnCatalog.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnCatalog.UseVisualStyleBackColor = false;
             // 
             // btnCirculation
             // 
@@ -197,22 +364,22 @@
             this.btnCirculation.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnCirculation.UseVisualStyleBackColor = false;
             // 
-            // btnLibRsc
+            // btnInventMan
             // 
-            this.btnLibRsc.BackColor = System.Drawing.Color.Transparent;
-            this.btnLibRsc.FlatAppearance.BorderColor = System.Drawing.Color.AliceBlue;
-            this.btnLibRsc.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLibRsc.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLibRsc.ForeColor = System.Drawing.Color.Black;
-            this.btnLibRsc.Image = ((System.Drawing.Image)(resources.GetObject("btnLibRsc.Image")));
-            this.btnLibRsc.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnLibRsc.Location = new System.Drawing.Point(2, 241);
-            this.btnLibRsc.Name = "btnLibRsc";
-            this.btnLibRsc.Size = new System.Drawing.Size(263, 57);
-            this.btnLibRsc.TabIndex = 1;
-            this.btnLibRsc.Text = "   Library Resources";
-            this.btnLibRsc.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnLibRsc.UseVisualStyleBackColor = false;
+            this.btnInventMan.BackColor = System.Drawing.Color.Transparent;
+            this.btnInventMan.FlatAppearance.BorderColor = System.Drawing.Color.AliceBlue;
+            this.btnInventMan.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnInventMan.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnInventMan.ForeColor = System.Drawing.Color.Black;
+            this.btnInventMan.Image = ((System.Drawing.Image)(resources.GetObject("btnInventMan.Image")));
+            this.btnInventMan.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnInventMan.Location = new System.Drawing.Point(2, 241);
+            this.btnInventMan.Name = "btnInventMan";
+            this.btnInventMan.Size = new System.Drawing.Size(263, 57);
+            this.btnInventMan.TabIndex = 1;
+            this.btnInventMan.Text = "   Inventory Management";
+            this.btnInventMan.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnInventMan.UseVisualStyleBackColor = false;
             // 
             // btnMembersMng
             // 
@@ -232,141 +399,135 @@
             this.btnMembersMng.UseVisualStyleBackColor = false;
             this.btnMembersMng.Click += new System.EventHandler(this.btnMembersMng_Click);
             // 
-            // TimerSidebar
+            // panel5
             // 
-            this.TimerSidebar.Interval = 10;
-            this.TimerSidebar.Tick += new System.EventHandler(this.TimerSidebar_Tick);
+            this.panel5.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
+            this.panel5.BackColor = System.Drawing.Color.AliceBlue;
+            this.panel5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel5.Controls.Add(this.pictureBox3);
+            this.panel5.Controls.Add(this.label3);
+            this.panel5.Location = new System.Drawing.Point(1266, 62);
+            this.panel5.MinimumSize = new System.Drawing.Size(376, 416);
+            this.panel5.Name = "panel5";
+            this.panel5.Padding = new System.Windows.Forms.Padding(20);
+            this.panel5.Size = new System.Drawing.Size(376, 423);
+            this.panel5.TabIndex = 15;
             // 
-            // txtSearch
+            // pictureBox3
             // 
-            this.txtSearch.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtSearch.BackColor = System.Drawing.Color.White;
-            this.txtSearch.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtSearch.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtSearch.ForeColor = System.Drawing.Color.Gray;
-            this.txtSearch.Location = new System.Drawing.Point(1389, 6);
-            this.txtSearch.Multiline = true;
-            this.txtSearch.Name = "txtSearch";
-            this.txtSearch.Size = new System.Drawing.Size(316, 34);
-            this.txtSearch.TabIndex = 2;
+            this.pictureBox3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
+            this.pictureBox3.Location = new System.Drawing.Point(98, 52);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(199, 176);
+            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.pictureBox3.TabIndex = 3;
+            this.pictureBox3.TabStop = false;
             // 
-            // btnSearch
+            // label3
             // 
-            this.btnSearch.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnSearch.BackColor = System.Drawing.Color.Transparent;
-            this.btnSearch.FlatAppearance.BorderColor = System.Drawing.SystemColors.GradientInactiveCaption;
-            this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSearch.ForeColor = System.Drawing.Color.Transparent;
-            this.btnSearch.Image = ((System.Drawing.Image)(resources.GetObject("btnSearch.Image")));
-            this.btnSearch.Location = new System.Drawing.Point(1342, 7);
-            this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(41, 39);
-            this.btnSearch.TabIndex = 3;
-            this.btnSearch.UseVisualStyleBackColor = false;
+            this.label3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label3.Location = new System.Drawing.Point(94, 349);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(224, 23);
+            this.label3.TabIndex = 2;
+            this.label3.Text = "Total Books in Collection";
             // 
-            // btnNotif
+            // chartPeakBorrowing
             // 
-            this.btnNotif.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnNotif.FlatAppearance.BorderColor = System.Drawing.SystemColors.GradientInactiveCaption;
-            this.btnNotif.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNotif.Image = ((System.Drawing.Image)(resources.GetObject("btnNotif.Image")));
-            this.btnNotif.Location = new System.Drawing.Point(1711, 6);
-            this.btnNotif.Name = "btnNotif";
-            this.btnNotif.Size = new System.Drawing.Size(43, 33);
-            this.btnNotif.TabIndex = 4;
-            this.btnNotif.UseVisualStyleBackColor = true;
+            chartArea3.Name = "ChartArea1";
+            this.chartPeakBorrowing.ChartAreas.Add(chartArea3);
+            legend3.Name = "Legend1";
+            this.chartPeakBorrowing.Legends.Add(legend3);
+            this.chartPeakBorrowing.Location = new System.Drawing.Point(30, 548);
+            this.chartPeakBorrowing.Name = "chartPeakBorrowing";
+            series3.ChartArea = "ChartArea1";
+            series3.Legend = "Legend1";
+            series3.Name = "Series1";
+            this.chartPeakBorrowing.Series.Add(series3);
+            this.chartPeakBorrowing.Size = new System.Drawing.Size(787, 450);
+            this.chartPeakBorrowing.TabIndex = 16;
+            this.chartPeakBorrowing.Text = "Peak Borrowing Times";
             // 
-            // btnProfile
+            // chart1
             // 
-            this.btnProfile.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnProfile.FlatAppearance.BorderColor = System.Drawing.SystemColors.GradientInactiveCaption;
-            this.btnProfile.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnProfile.Image = ((System.Drawing.Image)(resources.GetObject("btnProfile.Image")));
-            this.btnProfile.Location = new System.Drawing.Point(1760, 3);
-            this.btnProfile.Name = "btnProfile";
-            this.btnProfile.Size = new System.Drawing.Size(50, 39);
-            this.btnProfile.TabIndex = 5;
-            this.btnProfile.UseVisualStyleBackColor = true;
-            this.btnProfile.Click += new System.EventHandler(this.btnProfile_Click);
-            // 
-            // btnLogout
-            // 
-            this.btnLogout.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnLogout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.btnLogout.Location = new System.Drawing.Point(1816, 4);
-            this.btnLogout.Name = "btnLogout";
-            this.btnLogout.Size = new System.Drawing.Size(107, 44);
-            this.btnLogout.TabIndex = 10;
-            this.btnLogout.Text = "Logout";
-            this.btnLogout.UseVisualStyleBackColor = true;
-            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
-            // 
-            // panel1
-            // 
-            this.panel1.BackColor = System.Drawing.Color.AliceBlue;
-            this.panel1.Controls.Add(this.pictureBox1);
-            this.panel1.Location = new System.Drawing.Point(421, 172);
-            this.panel1.Name = "panel1";
-            this.panel1.Padding = new System.Windows.Forms.Padding(0, 10, 20, 0);
-            this.panel1.Size = new System.Drawing.Size(324, 410);
-            this.panel1.TabIndex = 11;
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(68, 28);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(191, 176);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
+            chartArea4.Name = "ChartArea1";
+            this.chart1.ChartAreas.Add(chartArea4);
+            legend4.Name = "Legend1";
+            this.chart1.Legends.Add(legend4);
+            this.chart1.Location = new System.Drawing.Point(850, 548);
+            this.chart1.Name = "chart1";
+            series4.ChartArea = "ChartArea1";
+            series4.Legend = "Legend1";
+            series4.Name = "Series1";
+            this.chart1.Series.Add(series4);
+            this.chart1.Size = new System.Drawing.Size(792, 450);
+            this.chart1.TabIndex = 17;
+            this.chart1.Text = "chart1";
             // 
             // Dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
-            this.ClientSize = new System.Drawing.Size(1924, 953);
-            this.Controls.Add(this.panel1);
-            this.Controls.Add(this.btnLogout);
-            this.Controls.Add(this.btnProfile);
-            this.Controls.Add(this.btnNotif);
-            this.Controls.Add(this.btnSearch);
-            this.Controls.Add(this.txtSearch);
+            this.ClientSize = new System.Drawing.Size(1924, 1055);
+            this.Controls.Add(this.panel4);
             this.Controls.Add(this.pnlSidebar1);
-            this.ForeColor = System.Drawing.Color.Transparent;
             this.Name = "Dashboard";
-            this.Padding = new System.Windows.Forms.Padding(0, 0, 15, 0);
-            this.Text = " ";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Dashboard";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-            this.pnlSidebar1.ResumeLayout(false);
+            this.panel4.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
+            this.pnlSidebar1.ResumeLayout(false);
+            this.panel5.ResumeLayout(false);
+            this.panel5.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chartPeakBorrowing)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chart1)).EndInit();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
         #endregion
 
+        private System.Windows.Forms.Panel panel4;
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.PictureBox pictureBox4;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Button btnLogout;
+        private System.Windows.Forms.Button btnProfile;
+        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.PictureBox pictureBox2;
+        private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Panel pnlSidebar1;
-        private System.Windows.Forms.Button btnMembersMng;
-        private System.Windows.Forms.Button btnLibRsc;
-        private System.Windows.Forms.Button btnReports;
-        private System.Windows.Forms.Button btnPayments;
-        private System.Windows.Forms.Button btnInventory;
-        private System.Windows.Forms.Button btnCirculation;
         private System.Windows.Forms.Button btnDashboard;
         private System.Windows.Forms.Button btnSettings;
-        private System.Windows.Forms.Button btntoggle;
-        private System.Windows.Forms.Timer TimerSidebar;
-        private System.Windows.Forms.TextBox txtSearch;
-        private System.Windows.Forms.Button btnSearch;
-        private System.Windows.Forms.Button btnNotif;
-        private System.Windows.Forms.Button btnProfile;
-        private System.Windows.Forms.Button btnLogout;
-        private System.ComponentModel.BackgroundWorker backgroundWorker1;
-        private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Button btnReports;
+        private System.Windows.Forms.Button btnFinePenalty;
+        private System.Windows.Forms.Button btnCatalog;
+        private System.Windows.Forms.Button btnCirculation;
+        private System.Windows.Forms.Button btnInventMan;
+        private System.Windows.Forms.Button btnMembersMng;
+        private System.Windows.Forms.Panel panel5;
+        private System.Windows.Forms.PictureBox pictureBox3;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.DataVisualization.Charting.Chart chartPeakBorrowing;
+        private System.Windows.Forms.DataVisualization.Charting.Chart chart1;
     }
 }

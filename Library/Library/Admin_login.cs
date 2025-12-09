@@ -23,7 +23,7 @@ namespace Library
 
         private void btnSignup_Click(object sender, EventArgs e)
         {
-            string username = txtUsername.Text.Trim();
+            string username = txtIdnumber.Text.Trim();
             string password = txtPassword.Text.Trim();
 
             Users user = UserRepository.Login(username, password);
@@ -35,6 +35,8 @@ namespace Library
                 this.Hide();
                 Dashboard dashb = new Dashboard(user);
                 dashb.Show();
+
+                new Form1().Hide();
             }
             else
             {
@@ -42,6 +44,13 @@ namespace Library
 
             }
 
-        }   
+        }
+
+        private void lblSignup_Click(object sender, EventArgs e)
+        {
+            Admin_Signup signup = new Admin_Signup();
+            signup.Show();
+            this.Close();
+        }
     }
 }

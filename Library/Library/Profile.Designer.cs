@@ -147,7 +147,9 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(428, 360);
+            this.ControlBox = false;
             this.Controls.Add(this.lblUsername);
             this.Controls.Add(this.btnProfClose);
             this.Controls.Add(this.btnProfSave);
@@ -159,8 +161,8 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.lbl1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.MaximizeBox = false;
             this.Name = "Profile";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Profile";
             this.ResumeLayout(false);
             this.PerformLayout();

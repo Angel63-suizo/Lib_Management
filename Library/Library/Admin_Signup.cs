@@ -33,7 +33,7 @@ namespace Library
         {
             Users newUser = new Users
             {
-                Username = txtNewUsername.Text,
+                Username = txtIdnumber.Text,
                 Email = txtEmail.Text,
                 Role = "Librarian"
             };
