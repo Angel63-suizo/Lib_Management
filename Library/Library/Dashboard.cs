@@ -13,8 +13,8 @@ namespace Library
 {
     public partial class Dashboard : Form
     {
-        private Users LoggedInUser;
-        public Dashboard(Users user)
+        private Librarian LoggedInUser;
+        public Dashboard(Librarian user)
         {
             InitializeComponent();
             LoggedInUser = user;

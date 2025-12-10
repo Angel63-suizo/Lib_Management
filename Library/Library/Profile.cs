@@ -13,8 +13,8 @@ namespace Library
 {
     public partial class Profile : Form
     {
-        private Users LoggedInUser;
-        public Profile(Users user)
+        private Librarian LoggedInUser;
+        public Profile(Librarian user)
         {
             InitializeComponent();
             LoggedInUser = user;
@@ -23,24 +23,20 @@ namespace Library
 
         private void LoadProfile()
         {
-            lblUsername.Text = LoggedInUser.Username;
-            txtFirstName.Text = LoggedInUser.FirstName;
-            txtLastName.Text = LoggedInUser.LastName;
-            txtPhone.Text = LoggedInUser.Phone;
         }
 
         private void btnProfSave_Click(object sender, EventArgs e)
         {
-            LoggedInUser.FirstName = txtFirstName.Text.Trim();
-            LoggedInUser.LastName = txtLastName.Text.Trim();
-            LoggedInUser.Phone = txtPhone.Text.Trim();
+         /*   LoggedInUser.FirstName = lblUsername.Text.Trim();
+            LoggedInUser.LastName = lblUsername.Text.Trim();
+            
 
             bool updated = UserRepository.UpdateProfile(LoggedInUser);
 
             if (updated)
                 MessageBox.Show("Profile updated successfully!");
             else
-                MessageBox.Show("Update failed.");
+                MessageBox.Show("Update failed.");*/
         }
 
         private void btnLogout_Click(object sender, EventArgs e)
@@ -54,6 +50,13 @@ namespace Library
 
         private void btnProfilePic_Click(object sender, EventArgs e)
         {
+        }
+
+        private void Profile_Load(object sender, EventArgs e)
+        {
+            lblUsername.Text = LoggedInUser.IdNumber;
+            lblfirstname.Text = LoggedInUser.FirstName;
+            lbllastname.Text = LoggedInUser.LastName;
         }
     }
 }

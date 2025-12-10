@@ -1,12 +1,14 @@
-﻿using Org.BouncyCastle.Bcpg;
+﻿using MySql.Data.MySqlClient;
+using Org.BouncyCastle.Bcpg;
 using System;
 using System.Collections.Generic;
-using MySql.Data.MySqlClient;
+using System.Data;
 using System.Linq;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.ListView;
 
 namespace Library.model
 {
@@ -21,13 +23,13 @@ namespace Library.model
             }
         }
 
-        public static Users Login(string username, string password)
+        public static Librarian Login(string idnumber, string password)
         {
             using (var conn = Database.GetConnection())
             using (var cmd = new MySqlCommand("sp_login_user", conn))
             {
                 cmd.CommandType = System.Data.CommandType.StoredProcedure;
-                cmd.Parameters.AddWithValue("@p_username", username);
+                cmd.Parameters.AddWithValue("@p_idnumber", idnumber);
 
                 conn.Open();
                 using (var reader = cmd.ExecuteReader())
@@ -37,10 +39,10 @@ namespace Library.model
                         string passwordHash = reader["PasswordHash"].ToString();
                         if (passwordHash == HashPassword(password))
                         {
-                            return new Users
+                            return new Librarian
                             {
                                 UserId = Convert.ToInt32(reader["UserId"]),
-                                Username = reader["Username"].ToString(),
+                                IdNumber = reader["IdNumber"].ToString(),
                                 FirstName = reader["FirstName"].ToString(),
                                 LastName = reader["LastName"].ToString(),
                                 Phone = reader["Phone"].ToString(),
@@ -55,24 +57,26 @@ namespace Library.model
             return null;
         }
 
-        public static bool Signup (Users user, string password)
+        public static bool Signup (Librarian user, string password)
         {
             using (var conn = Database.GetConnection())
             using (var cmd = new MySqlCommand("sp_register_user", conn))
             {
                 cmd.CommandType = System.Data.CommandType.StoredProcedure;
 
-                cmd.Parameters.AddWithValue("@p_username", user.Username);
+                cmd.Parameters.AddWithValue("@p_idnumber", user.IdNumber);
                 cmd.Parameters.AddWithValue("@p_passwordHash", HashPassword(password));
                 cmd.Parameters.AddWithValue("@p_email", user.Email);
                 cmd.Parameters.AddWithValue("@p_role", user.Role);
+                cmd.Parameters.AddWithValue("@p_firstname", user.FirstName);
+                cmd.Parameters.AddWithValue("@p_lastname", user.LastName);
                 cmd.Parameters.AddWithValue("@p_CreateAt", user.CreatedAt);
 
                 conn.Open();
                 return cmd.ExecuteNonQuery() > 0;
             }
         }
-        public static bool UpdateProfile(Users user)
+        public static bool UpdateProfile(Librarian user)
         {
             using (var conn = Database.GetConnection())
             using (var cmd = new MySqlCommand("sp_update_profile", conn))
@@ -83,11 +87,93 @@ namespace Library.model
                 cmd.Parameters.AddWithValue("@p_firstname", user.FirstName);
                 cmd.Parameters.AddWithValue("@p_lastname", user.LastName);
                 cmd.Parameters.AddWithValue("@p_phone", user.Phone);
+                cmd.Parameters.AddWithValue("@p_role", user.Role);
+                cmd.Parameters.AddWithValue("@p_idnumber", user.IdNumber);
+                cmd.Parameters.AddWithValue("@p_createat", user.CreatedAt);
+
 
                 conn.Open();
                 return cmd.ExecuteNonQuery() > 0;
             }
-        }   
+        }
+        public static List<MemberType> GetMemberTypes()
+        {
+            List<MemberType> list = new List<MemberType>();
+
+            using (var conn = Database.GetConnection())
+            using (var cmd = new MySqlCommand("sp_membertype_fetch", conn))
+            {
+                conn.Open();
+                cmd.CommandType = System.Data.CommandType.StoredProcedure;
+
+                using (MySqlDataReader reader = cmd.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        list.Add(new MemberType
+                        {
+                            memberTypeId = Convert.ToInt32(reader["MemberTypeId"]),
+                            name = reader["Name"].ToString()
+                        });
+                    }
+                }
+            }
+            return list;
+        }
+        public static bool MemberRegister(Member user, string password)
+        {
+            using (var conn = Database.GetConnection())
+            using (var cmd = new MySqlCommand("p_member_signup", conn))
+            {
+                cmd.CommandType = System.Data.CommandType.StoredProcedure;
+
+                cmd.Parameters.AddWithValue("@p_idnumber", user.IdNumber);
+                cmd.Parameters.AddWithValue("@p_passwordHash", HashPassword(password));
+                cmd.Parameters.AddWithValue("@p_firstName", user.FirstName);
+                cmd.Parameters.AddWithValue("@p_lastName",user. LastName);
+                cmd.Parameters.AddWithValue("@p_email", user.Email);
+                cmd.Parameters.AddWithValue("@p_memberTypeId", user.memberTypeId);
+
+                //cmd.Parameters.AddWithValue("@p_registerdate", user.registrationDate);
+
+                conn.Open();
+                return cmd.ExecuteNonQuery() > 0;
+            }
+        }
+        public static Member MemberLogin(string idnumber, string password)
+        {
+            using (var conn = Database.GetConnection())
+            using (var cmd = new MySqlCommand("p_member_login", conn))
+            {
+                conn.Open();
+                cmd.CommandType = System.Data.CommandType.StoredProcedure;
+                cmd.Parameters.AddWithValue("@p_idNumber", idnumber);
+                using (MySqlDataReader reader = cmd.ExecuteReader())
+                {
+                    if (reader.Read())
+                    {
+                        string passwordHash = reader["PasswordHash"].ToString();
+                        if (passwordHash == HashPassword(password))
+                        {
+
+                            return new Member
+                            {
+                                UserId = Convert.ToInt32(reader["UserId"]),
+                                IdNumber = reader["IdNumber"].ToString(),
+                                FirstName = reader["FirstName"].ToString(),
+                                LastName = reader["LastName"].ToString(),
+                                Email = reader["Email"].ToString(),
+                                memberTypeId = Convert.ToInt32(reader["MemberTypeId"]),
+                                status = reader["Status"].ToString()
+                            };
+                        }
+                    }
+                }
+            }
+
+            return null;
+        }
+        
     }
 }
 

@@ -38,14 +38,14 @@
             this.label6 = new System.Windows.Forms.Label();
             this.txtNewPassword = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
+            this.lblSignup = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.txtNewFirstname = new System.Windows.Forms.TextBox();
+            this.txtFirstname = new System.Windows.Forms.TextBox();
             this.label8 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
-            this.txtNewLastname = new System.Windows.Forms.TextBox();
+            this.txtLastname = new System.Windows.Forms.TextBox();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -147,17 +147,17 @@
             this.label4.TabIndex = 43;
             this.label4.Text = "Already have an account? go to";
             // 
-            // label7
+            // lblSignup
             // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = System.Drawing.Color.RoyalBlue;
-            this.label7.Location = new System.Drawing.Point(917, 565);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(43, 16);
-            this.label7.TabIndex = 44;
-            this.label7.Text = "Log in";
-            this.label7.Click += new System.EventHandler(this.label7_Click);
+            this.lblSignup.AutoSize = true;
+            this.lblSignup.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSignup.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.lblSignup.Location = new System.Drawing.Point(917, 565);
+            this.lblSignup.Name = "lblSignup";
+            this.lblSignup.Size = new System.Drawing.Size(43, 16);
+            this.lblSignup.TabIndex = 44;
+            this.lblSignup.Text = "Log in";
+            this.lblSignup.Click += new System.EventHandler(this.label7_Click);
             // 
             // panel1
             // 
@@ -196,15 +196,15 @@
             this.pictureBox1.TabStop = false;
             this.pictureBox1.WaitOnLoad = true;
             // 
-            // txtNewFirstname
+            // txtFirstname
             // 
-            this.txtNewFirstname.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNewFirstname.ForeColor = System.Drawing.Color.DimGray;
-            this.txtNewFirstname.Location = new System.Drawing.Point(704, 251);
-            this.txtNewFirstname.Multiline = true;
-            this.txtNewFirstname.Name = "txtNewFirstname";
-            this.txtNewFirstname.Size = new System.Drawing.Size(327, 32);
-            this.txtNewFirstname.TabIndex = 47;
+            this.txtFirstname.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtFirstname.ForeColor = System.Drawing.Color.DimGray;
+            this.txtFirstname.Location = new System.Drawing.Point(704, 251);
+            this.txtFirstname.Multiline = true;
+            this.txtFirstname.Name = "txtFirstname";
+            this.txtFirstname.Size = new System.Drawing.Size(327, 32);
+            this.txtFirstname.TabIndex = 47;
             // 
             // label8
             // 
@@ -226,15 +226,15 @@
             this.label9.TabIndex = 49;
             this.label9.Text = "Last Name:";
             // 
-            // txtNewLastname
+            // txtLastname
             // 
-            this.txtNewLastname.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNewLastname.ForeColor = System.Drawing.Color.DimGray;
-            this.txtNewLastname.Location = new System.Drawing.Point(704, 312);
-            this.txtNewLastname.Multiline = true;
-            this.txtNewLastname.Name = "txtNewLastname";
-            this.txtNewLastname.Size = new System.Drawing.Size(327, 32);
-            this.txtNewLastname.TabIndex = 50;
+            this.txtLastname.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtLastname.ForeColor = System.Drawing.Color.DimGray;
+            this.txtLastname.Location = new System.Drawing.Point(704, 312);
+            this.txtLastname.Multiline = true;
+            this.txtLastname.Name = "txtLastname";
+            this.txtLastname.Size = new System.Drawing.Size(327, 32);
+            this.txtLastname.TabIndex = 50;
             // 
             // Admin_Signup
             // 
@@ -242,12 +242,12 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
             this.ClientSize = new System.Drawing.Size(1060, 614);
-            this.Controls.Add(this.txtNewLastname);
+            this.Controls.Add(this.txtLastname);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.label8);
-            this.Controls.Add(this.txtNewFirstname);
+            this.Controls.Add(this.txtFirstname);
             this.Controls.Add(this.panel1);
-            this.Controls.Add(this.label7);
+            this.Controls.Add(this.lblSignup);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label);
             this.Controls.Add(this.txtNewPassword);
@@ -261,6 +261,7 @@
             this.Name = "Admin_Signup";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Admin_Signup";
+            this.Load += new System.EventHandler(this.Admin_Signup_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
@@ -279,13 +280,13 @@
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.TextBox txtNewPassword;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label lblSignup;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label label1;
         public System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.TextBox txtNewFirstname;
+        private System.Windows.Forms.TextBox txtFirstname;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.TextBox txtNewLastname;
+        private System.Windows.Forms.TextBox txtLastname;
     }
 }

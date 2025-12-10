@@ -80,7 +80,7 @@
             this.btnLogin.Name = "btnLogin";
             this.btnLogin.Size = new System.Drawing.Size(216, 50);
             this.btnLogin.TabIndex = 6;
-            this.btnLogin.Text = "Create Account";
+            this.btnLogin.Text = "Open Account";
             this.btnLogin.UseVisualStyleBackColor = false;
             this.btnLogin.Click += new System.EventHandler(this.btnSignup_Click);
             // 
@@ -134,6 +134,7 @@
             this.btnMemSignup.TabIndex = 11;
             this.btnMemSignup.Text = "Signup";
             this.btnMemSignup.UseVisualStyleBackColor = false;
+            this.btnMemSignup.Click += new System.EventHandler(this.btnMemSignup_Click);
             // 
             // label3
             // 

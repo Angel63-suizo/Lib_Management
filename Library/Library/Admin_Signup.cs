@@ -31,10 +31,12 @@ namespace Library
 
         private void btnSignup_Click(object sender, EventArgs e)
         {
-            Users newUser = new Users
+            Librarian newUser = new Librarian
             {
-                Username = txtIdnumber.Text,
+                IdNumber = txtIdnumber.Text,
                 Email = txtEmail.Text,
+                FirstName = txtFirstname.Text,
+                LastName = txtLastname.Text,
                 Role = "Librarian"
             };
 
@@ -48,8 +50,13 @@ namespace Library
             }
             else
             {
-                MessageBox.Show("Signup failed. Username may already exist.");
+                MessageBox.Show("Signup failed. ID number may already exist.");
             }
+
+        }
+
+        private void Admin_Signup_Load(object sender, EventArgs e)
+        {
 
         }
     }

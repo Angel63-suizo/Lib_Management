@@ -34,17 +34,20 @@ namespace Library
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            Admin_login lForm=new Admin_login();
-            lForm.Show();
-
-            
+            new Member_login().Show();
         }
 
         private void btnSignup_Click(object sender, EventArgs e)
         {
-            Admin_Signup sForm =new Admin_Signup();
-            sForm.Show();
-            
+            Admin_login lForm = new Admin_login();
+            lForm.Show();
+
+
+        }
+
+        private void btnMemSignup_Click(object sender, EventArgs e)
+        {
+            new Member_signup().Show();
         }
     }
 }

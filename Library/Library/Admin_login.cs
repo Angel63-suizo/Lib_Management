@@ -23,10 +23,10 @@ namespace Library
 
         private void btnSignup_Click(object sender, EventArgs e)
         {
-            string username = txtIdnumber.Text.Trim();
+            string idnumber = txtIdnumber.Text.Trim();
             string password = txtPassword.Text.Trim();
 
-            Users user = UserRepository.Login(username, password);
+            Librarian user = UserRepository.Login(idnumber, password);
 
             if (user != null)
             {
@@ -40,13 +40,18 @@ namespace Library
             }
             else
             {
-                MessageBox.Show("Invalid username or password.");
+                MessageBox.Show("Invalid ID number or password.");
 
             }
 
         }
 
         private void lblSignup_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblLogin_Click(object sender, EventArgs e)
         {
             Admin_Signup signup = new Admin_Signup();
             signup.Show();
