@@ -54,7 +54,7 @@ namespace Library
 
         private void Profile_Load(object sender, EventArgs e)
         {
-            lblUsername.Text = LoggedInUser.IdNumber;
+            lblUsername.Text = LoggedInUser.Email;
             lblfirstname.Text = LoggedInUser.FirstName;
             lbllastname.Text = LoggedInUser.LastName;
         }

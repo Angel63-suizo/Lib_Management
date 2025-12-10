@@ -14,10 +14,18 @@ namespace Library
     public partial class Dashboard : Form
     {
         private Librarian LoggedInUser;
+
+        public Users User { get; }
+
         public Dashboard(Librarian user)
         {
             InitializeComponent();
             LoggedInUser = user;
+        }
+
+        public Dashboard(Users user)
+        {
+            User = user;
         }
 
         private void btntoggle_Click(object sender, EventArgs e)

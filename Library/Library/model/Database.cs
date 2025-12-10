@@ -10,7 +10,7 @@ namespace Library.model
     internal class Database
     {
         public static string ConnectionString =
-            "Server=localhost;     Port=3306;     Database=library;     Uid=root;     Pwd=;";
+            "Server=localhost;     Port=3306;     Database=librarydb;     Uid=root;     Pwd=;";
 
         public static MySqlConnection GetConnection()
         {

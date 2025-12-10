@@ -34,9 +34,9 @@
             this.label = new System.Windows.Forms.Label();
             this.txtEmail = new System.Windows.Forms.TextBox();
             this.label5 = new System.Windows.Forms.Label();
-            this.txtIdnumber = new System.Windows.Forms.TextBox();
+            this.txtUsername = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
-            this.txtNewPassword = new System.Windows.Forms.TextBox();
+            this.txtConfirmPassword = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
             this.lblSignup = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
@@ -46,6 +46,12 @@
             this.label8 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
             this.txtLastname = new System.Windows.Forms.TextBox();
+            this.sdf = new System.Windows.Forms.Label();
+            this.cmbMemberType = new System.Windows.Forms.ComboBox();
+            this.txtPassword = new System.Windows.Forms.TextBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.txtCardNumber = new System.Windows.Forms.TextBox();
+            this.label7 = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -81,61 +87,61 @@
             // 
             this.label.AutoSize = true;
             this.label.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label.Location = new System.Drawing.Point(590, 199);
+            this.label.Location = new System.Drawing.Point(566, 175);
             this.label.Name = "label";
-            this.label.Size = new System.Drawing.Size(97, 21);
+            this.label.Size = new System.Drawing.Size(91, 21);
             this.label.TabIndex = 42;
-            this.label.Text = "ID Number:";
+            this.label.Text = "Username:";
             // 
             // txtEmail
             // 
             this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtEmail.ForeColor = System.Drawing.Color.DimGray;
-            this.txtEmail.Location = new System.Drawing.Point(704, 129);
+            this.txtEmail.Location = new System.Drawing.Point(570, 130);
             this.txtEmail.Multiline = true;
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(327, 31);
+            this.txtEmail.Size = new System.Drawing.Size(461, 31);
             this.txtEmail.TabIndex = 37;
             // 
             // label5
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(590, 139);
+            this.label5.Location = new System.Drawing.Point(570, 106);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(57, 21);
             this.label5.TabIndex = 38;
             this.label5.Text = "Email:";
             // 
-            // txtIdnumber
+            // txtUsername
             // 
-            this.txtIdnumber.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtIdnumber.ForeColor = System.Drawing.Color.DimGray;
-            this.txtIdnumber.Location = new System.Drawing.Point(704, 188);
-            this.txtIdnumber.Multiline = true;
-            this.txtIdnumber.Name = "txtIdnumber";
-            this.txtIdnumber.Size = new System.Drawing.Size(327, 32);
-            this.txtIdnumber.TabIndex = 39;
+            this.txtUsername.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtUsername.ForeColor = System.Drawing.Color.DimGray;
+            this.txtUsername.Location = new System.Drawing.Point(570, 199);
+            this.txtUsername.Multiline = true;
+            this.txtUsername.Name = "txtUsername";
+            this.txtUsername.Size = new System.Drawing.Size(461, 32);
+            this.txtUsername.TabIndex = 39;
             // 
             // label6
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(590, 383);
+            this.label6.Location = new System.Drawing.Point(570, 323);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(87, 21);
             this.label6.TabIndex = 40;
             this.label6.Text = "Password:";
             // 
-            // txtNewPassword
+            // txtConfirmPassword
             // 
-            this.txtNewPassword.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNewPassword.ForeColor = System.Drawing.Color.DimGray;
-            this.txtNewPassword.Location = new System.Drawing.Point(704, 372);
-            this.txtNewPassword.Multiline = true;
-            this.txtNewPassword.Name = "txtNewPassword";
-            this.txtNewPassword.Size = new System.Drawing.Size(327, 32);
-            this.txtNewPassword.TabIndex = 41;
+            this.txtConfirmPassword.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtConfirmPassword.ForeColor = System.Drawing.Color.DimGray;
+            this.txtConfirmPassword.Location = new System.Drawing.Point(570, 429);
+            this.txtConfirmPassword.Multiline = true;
+            this.txtConfirmPassword.Name = "txtConfirmPassword";
+            this.txtConfirmPassword.Size = new System.Drawing.Size(208, 32);
+            this.txtConfirmPassword.TabIndex = 41;
             // 
             // label4
             // 
@@ -173,10 +179,11 @@
             // 
             // label1
             // 
+            this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Comic Sans MS", 13.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label1.Location = new System.Drawing.Point(87, 413);
+            this.label1.Location = new System.Drawing.Point(78, 464);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(334, 32);
             this.label1.TabIndex = 2;
@@ -184,11 +191,13 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.pictureBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(48, 78);
+            this.pictureBox1.Location = new System.Drawing.Point(45, 26);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(400, 400);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize;
@@ -200,17 +209,17 @@
             // 
             this.txtFirstname.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtFirstname.ForeColor = System.Drawing.Color.DimGray;
-            this.txtFirstname.Location = new System.Drawing.Point(704, 251);
+            this.txtFirstname.Location = new System.Drawing.Point(570, 274);
             this.txtFirstname.Multiline = true;
             this.txtFirstname.Name = "txtFirstname";
-            this.txtFirstname.Size = new System.Drawing.Size(327, 32);
+            this.txtFirstname.Size = new System.Drawing.Size(208, 32);
             this.txtFirstname.TabIndex = 47;
             // 
             // label8
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(590, 262);
+            this.label8.Location = new System.Drawing.Point(570, 250);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(97, 21);
             this.label8.TabIndex = 48;
@@ -220,7 +229,7 @@
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(590, 323);
+            this.label9.Location = new System.Drawing.Point(802, 250);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(95, 21);
             this.label9.TabIndex = 49;
@@ -230,11 +239,75 @@
             // 
             this.txtLastname.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtLastname.ForeColor = System.Drawing.Color.DimGray;
-            this.txtLastname.Location = new System.Drawing.Point(704, 312);
+            this.txtLastname.Location = new System.Drawing.Point(804, 274);
             this.txtLastname.Multiline = true;
             this.txtLastname.Name = "txtLastname";
-            this.txtLastname.Size = new System.Drawing.Size(327, 32);
+            this.txtLastname.Size = new System.Drawing.Size(227, 32);
             this.txtLastname.TabIndex = 50;
+            // 
+            // sdf
+            // 
+            this.sdf.AutoSize = true;
+            this.sdf.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.sdf.Location = new System.Drawing.Point(570, 405);
+            this.sdf.Name = "sdf";
+            this.sdf.Size = new System.Drawing.Size(143, 21);
+            this.sdf.TabIndex = 51;
+            this.sdf.Text = "Confirm Password";
+            this.sdf.Click += new System.EventHandler(this.label3_Click);
+            // 
+            // cmbMemberType
+            // 
+            this.cmbMemberType.FormattingEnabled = true;
+            this.cmbMemberType.Items.AddRange(new object[] {
+            "Students",
+            "Faculty",
+            "Staff",
+            "Visitor"});
+            this.cmbMemberType.Location = new System.Drawing.Point(821, 431);
+            this.cmbMemberType.Name = "cmbMemberType";
+            this.cmbMemberType.Size = new System.Drawing.Size(208, 24);
+            this.cmbMemberType.TabIndex = 52;
+            // 
+            // txtPassword
+            // 
+            this.txtPassword.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPassword.ForeColor = System.Drawing.Color.DimGray;
+            this.txtPassword.Location = new System.Drawing.Point(570, 347);
+            this.txtPassword.Multiline = true;
+            this.txtPassword.Name = "txtPassword";
+            this.txtPassword.Size = new System.Drawing.Size(208, 32);
+            this.txtPassword.TabIndex = 53;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(817, 405);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(117, 21);
+            this.label3.TabIndex = 54;
+            this.label3.Text = "Member Type:";
+            // 
+            // txtCardNumber
+            // 
+            this.txtCardNumber.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtCardNumber.ForeColor = System.Drawing.Color.DimGray;
+            this.txtCardNumber.Location = new System.Drawing.Point(806, 347);
+            this.txtCardNumber.Multiline = true;
+            this.txtCardNumber.Name = "txtCardNumber";
+            this.txtCardNumber.Size = new System.Drawing.Size(223, 32);
+            this.txtCardNumber.TabIndex = 55;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(800, 323);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(105, 21);
+            this.label7.TabIndex = 56;
+            this.label7.Text = "Card number";
             // 
             // Admin_Signup
             // 
@@ -242,6 +315,12 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
             this.ClientSize = new System.Drawing.Size(1060, 614);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.txtCardNumber);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.txtPassword);
+            this.Controls.Add(this.cmbMemberType);
+            this.Controls.Add(this.sdf);
             this.Controls.Add(this.txtLastname);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.label8);
@@ -250,9 +329,9 @@
             this.Controls.Add(this.lblSignup);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label);
-            this.Controls.Add(this.txtNewPassword);
+            this.Controls.Add(this.txtConfirmPassword);
             this.Controls.Add(this.label6);
-            this.Controls.Add(this.txtIdnumber);
+            this.Controls.Add(this.txtUsername);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.txtEmail);
             this.Controls.Add(this.btnSignup);
@@ -276,9 +355,9 @@
         private System.Windows.Forms.Label label;
         private System.Windows.Forms.TextBox txtEmail;
         private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox txtIdnumber;
+        private System.Windows.Forms.TextBox txtUsername;
         private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.TextBox txtNewPassword;
+        private System.Windows.Forms.TextBox txtConfirmPassword;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label lblSignup;
         private System.Windows.Forms.Panel panel1;
@@ -288,5 +367,11 @@
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.TextBox txtLastname;
+        private System.Windows.Forms.Label sdf;
+        private System.Windows.Forms.ComboBox cmbMemberType;
+        private System.Windows.Forms.TextBox txtPassword;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.TextBox txtCardNumber;
+        private System.Windows.Forms.Label label7;
     }
 }
